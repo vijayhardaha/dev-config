@@ -6,6 +6,7 @@
     "module": "Preserve",
     "moduleDetection": "force",
     "moduleResolution": "bundler",
+    "types": ["node"],
     "allowImportingTsExtensions": true,
     "paths": { "@/*": ["./src/*"] },
     "resolveJsonModule": true,

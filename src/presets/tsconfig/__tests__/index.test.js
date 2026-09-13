@@ -31,4 +31,10 @@ describe('tsconfig/index.json', () => {
 
     expect(module.default.compilerOptions.strict).toBe(true);
   });
+
+  it('should include Node.js type definitions', async () => {
+    const module = await import('../index.json', { assert: { type: 'json' } });
+
+    expect(module.default.compilerOptions.types).toEqual(['node']);
+  });
 });
