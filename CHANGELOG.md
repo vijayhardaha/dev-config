@@ -5,7 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.6.1] - Unreleased
+## [2.6.2] - 2026-09-13
+
+### Fixed
+
+- Include Node.js type definitions in the shared TypeScript preset so Node.js globals and built-in module types are available to consumers extending `@vijayhardaha/dev-config/tsconfig`.
+
+### Changed
+
+- Update development tooling dependencies, including ESLint, Next.js, TypeScript ESLint, Vitest, `eslint-plugin-jsdoc`, and `globals`, and refresh the Bun lockfile.
+
+## [2.6.1] - 2026-08-30
 
 ### Fixed
 
