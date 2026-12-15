@@ -20,8 +20,8 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
-import { loadTailwindPlugins } from './tailwind-plugins.js';
 import { PRETTIER } from '../../../lib/constants/prettier.js';
+import { loadTailwindPlugins } from './tailwind-plugins.js';
 
 /**
  * Candidate paths probed (relative to the recipe's `cwd`) for the main
