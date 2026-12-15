@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.3] - 2026-12-15
+
+### Fixed
+
+- Fix the import order in the Tailwind ESLint recipe so the shared Prettier constants import (`../../../lib/constants/prettier.js`) is grouped before the sibling plugin loader import (`./tailwind-plugins.js`), matching the parent-before-sibling ordering enforced by `import-x/order`. No runtime behavior changes.
+
+### Changed
+
+- Update development tooling dependencies, including `eslint` (^10.17.0), `next`/`eslint-config-next` (^16.5.1), `typescript-eslint`/`@typescript-eslint/*` (^8.76.0), `vitest`/`@vitest/coverage-v8` (^5.1.2), `eslint-plugin-jsdoc` (^65.8.3, a major bump from 64), `eslint-plugin-better-tailwindcss` (^4.12.0), `eslint-plugin-import-x` (^4.20.2), `eslint-config-prettier` (^10.2.0), `eslint-plugin-prettier` (^5.5.7), the commitlint packages (^21.3.0), `prettier` (^3.10.3), `globals` (^17.15.0), `release-it` (^21.2.0), and `tailwindcss` (^4.3.5), and refresh the Bun lockfile.
+
 ## [2.6.2] - 2026-09-13
 
 ### Fixed
